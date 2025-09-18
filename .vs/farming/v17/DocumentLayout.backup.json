@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\source\\repos\\farming\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|c:\\users\\lab_services_student\\source\\repos\\farming\\farming\\loadmarks.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|solutionrelative:farming\\loadmarks.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|c:\\users\\lab_services_student\\source\\repos\\farming\\farming\\loadmarks.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|solutionrelative:farming\\loadmarks.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|c:\\users\\lab_services_student\\source\\repos\\farming\\farming\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|solutionrelative:farming\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|c:\\users\\lab_services_student\\source\\repos\\farming\\farming\\control2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|solutionrelative:farming\\control2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|c:\\users\\lab_services_student\\source\\repos\\farming\\farming\\control2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|solutionrelative:farming\\control2.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|c:\\users\\lab_services_student\\source\\repos\\farming\\farming\\itemproducts.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|solutionrelative:farming\\itemproducts.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|c:\\users\\lab_services_student\\source\\repos\\farming\\farming\\itemproducts.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|solutionrelative:farming\\itemproducts.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|c:\\users\\lab_services_student\\source\\repos\\farming\\farming\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1898642-CD1D-41ED-B105-468910C44957}|farming\\farming.csproj|solutionrelative:farming\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoadMarks.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\LoadMarks.xaml.cs",
+              "RelativeDocumentMoniker": "farming\\LoadMarks.xaml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\LoadMarks.xaml.cs*",
+              "RelativeToolTip": "farming\\LoadMarks.xaml.cs*",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAUwIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T11:45:43.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ItemProducts.xaml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\ItemProducts.xaml",
+              "RelativeDocumentMoniker": "farming\\ItemProducts.xaml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\ItemProducts.xaml",
+              "RelativeToolTip": "farming\\ItemProducts.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-10T15:51:05.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Control2.xaml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\Control2.xaml",
+              "RelativeDocumentMoniker": "farming\\Control2.xaml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\Control2.xaml",
+              "RelativeToolTip": "farming\\Control2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-11T08:37:51.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "farming\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\MainWindow.xaml",
+              "RelativeToolTip": "farming\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-10T15:50:50.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoadMarks.xaml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\LoadMarks.xaml",
+              "RelativeDocumentMoniker": "farming\\LoadMarks.xaml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\LoadMarks.xaml",
+              "RelativeToolTip": "farming\\LoadMarks.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-15T08:21:40.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ItemProducts.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\ItemProducts.xaml.cs",
+              "RelativeDocumentMoniker": "farming\\ItemProducts.xaml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\ItemProducts.xaml.cs",
+              "RelativeToolTip": "farming\\ItemProducts.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAcwDEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T15:53:18.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Control2.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\Control2.xaml.cs",
+              "RelativeDocumentMoniker": "farming\\Control2.xaml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\Control2.xaml.cs",
+              "RelativeToolTip": "farming\\Control2.xaml.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAgwGIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:42:45.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "farming\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\farming\\farming\\MainWindow.xaml.cs",
+              "RelativeToolTip": "farming\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAawAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:38:23.662Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
